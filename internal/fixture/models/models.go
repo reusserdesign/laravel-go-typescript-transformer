@@ -5,6 +5,7 @@ import (
 	"time"
 
 	"go.laravel.com/db"
+	"go.laravel.com/model"
 	"go.laravel.com/numeric"
 	"go.laravel.com/pagination"
 
@@ -15,6 +16,8 @@ import (
 //
 //typescript:transform
 type User struct {
+	model.Model
+
 	ID              int64             `json:"id"`
 	Name            string            `json:"name"`
 	EmailVerifiedAt *time.Time        `json:"email_verified_at"`
@@ -44,6 +47,8 @@ type Timestamps struct {
 //
 //typescript:transform
 type Post struct {
+	model.Model
+
 	ID int64 `json:"id"`
 	Timestamps
 	Title  string         `json:"title"`
