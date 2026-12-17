@@ -3,7 +3,7 @@ module github.com/reusserdesign/laravel-go-typescript-transformer
 go 1.27
 
 require (
-	go.laravel.com v0.3.0
+	go.laravel.com v0.4.0
 	golang.org/x/tools v0.53.0
 )
 
